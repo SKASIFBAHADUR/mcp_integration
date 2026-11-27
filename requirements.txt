@@ -1,0 +1,19 @@
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+chromadb>=0.5.0
+openai>=1.40.0
+pydantic>=2.7.0
+pydantic-settings>=2.4.0
+streamlit>=1.38.0
+pytest>=8.0.0
+pytest-asyncio>=0.24.0
+python-dotenv>=1.0.0
+
+# MCP integration (pinned to the stable v1 SDK line - see README "MCP Integration"
+# section for why: mcp>=2.0 renamed FastMCP->MCPServer and reworked the client API,
+# and langchain-mcp-adapters (archived upstream) is the last non-beta LangChain bridge).
+mcp>=1.6.0,<2.0.0
+langchain-mcp-adapters>=0.1.0,<0.4.0
+mcp-server-fetch>=0.1.0

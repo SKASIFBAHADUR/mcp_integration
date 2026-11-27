@@ -1,0 +1,20 @@
+Senior Backend Engineer
+
+We are looking for a Senior Backend Engineer to join our platform team.
+
+Requirements:
+- 5+ years of professional software engineering experience
+- Strong proficiency in Python
+- Hands-on experience with AWS (EC2, S3, Lambda)
+- Experience with Docker and containerized deployments
+- Solid understanding of PostgreSQL and relational data modeling
+- Bachelor's degree in Computer Science or equivalent practical experience
+
+Nice to have:
+- Experience with Kubernetes
+- Familiarity with Go
+- Experience with GraphQL APIs
+- Exposure to Terraform and infrastructure as code
+- Experience setting up CI/CD pipelines
+
+This is a senior-level, backend-focused role on a small, high-ownership team.

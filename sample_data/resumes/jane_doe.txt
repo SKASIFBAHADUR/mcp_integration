@@ -1,0 +1,14 @@
+Jane Doe
+Full-stack / Backend Developer
+
+Summary: 4 years of experience across backend and frontend development.
+
+Experience:
+- Backend Developer, Streamline Labs (2022-Present): Built Python services running
+  in Docker containers, orchestrated with Kubernetes. Built GraphQL APIs for the
+  mobile team.
+- Junior Developer, WebWorks (2021-2022): Python and JavaScript full-stack work.
+
+Education: B.S. Software Engineering.
+
+Skills: Python, Docker, Kubernetes, GraphQL, JavaScript, React.

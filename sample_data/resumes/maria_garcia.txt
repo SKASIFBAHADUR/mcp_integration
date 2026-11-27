@@ -1,0 +1,15 @@
+Maria Garcia
+Cloud Backend Engineer
+
+Summary: 5 years of experience building cloud-native backend systems.
+
+Experience:
+- Backend Engineer, Nimbus Systems (2021-Present): Python services on AWS
+  (Lambda, S3), deployed via Docker and Kubernetes. Wrote Terraform modules for
+  all infrastructure and built CI/CD pipelines with GitHub Actions.
+- Software Engineer, Cloudy Days (2019-2021): Python and PostgreSQL data
+  pipelines.
+
+Education: B.S. Computer Engineering.
+
+Skills: Python, AWS, Docker, Kubernetes, Terraform, CI/CD, PostgreSQL.

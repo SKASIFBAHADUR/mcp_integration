@@ -1,0 +1,13 @@
+Wei Chen
+Junior Backend Developer
+
+Summary: 3 years of experience, early-career backend developer.
+
+Experience:
+- Backend Developer, StartUpX (2023-Present): Python scripts and small services,
+  containerized with Docker.
+- Intern, University Labs (2022-2023).
+
+Education: B.S. Computer Science (2023).
+
+Skills: Python, Docker, SQL basics, Git.

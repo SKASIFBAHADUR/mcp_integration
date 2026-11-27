@@ -1,0 +1,15 @@
+John Smith
+Backend Engineer
+
+Summary: 6 years of experience building backend services in Python.
+
+Experience:
+- Senior Software Engineer, Acme Corp (2021-Present): Built and maintained Python
+  microservices deployed on AWS (EC2, S3, Lambda). Containerized all services with
+  Docker. Owned a PostgreSQL-backed billing system serving 2M+ requests/day.
+- Software Engineer, Beta Inc (2019-2021): Wrote Python APIs, some exposure to Go
+  for a CLI tool.
+
+Education: B.S. Computer Science, State University.
+
+Skills: Python, AWS, Docker, PostgreSQL, Go, REST APIs, Git.

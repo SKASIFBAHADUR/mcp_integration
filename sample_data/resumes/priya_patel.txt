@@ -1,0 +1,14 @@
+Priya Patel
+Staff Backend Engineer
+
+Summary: 7 years of experience building large-scale backend platforms.
+
+Experience:
+- Staff Engineer, Quantum Systems (2020-Present): Led a team building Python
+  services on AWS (EC2, Lambda, S3), Dockerized deployments, PostgreSQL data
+  stores, and a GraphQL gateway API. Also maintained internal tools in Go.
+- Backend Engineer, DataForge (2017-2020): Python and PostgreSQL.
+
+Education: M.S. Computer Science.
+
+Skills: Python, AWS, Docker, PostgreSQL, GraphQL, Go, Kubernetes.
